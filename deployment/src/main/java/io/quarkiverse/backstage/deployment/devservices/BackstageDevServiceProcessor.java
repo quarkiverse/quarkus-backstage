@@ -114,8 +114,11 @@ public class BackstageDevServiceProcessor {
             log.debug("Removing Backstage Dev Service connection info from .quarkus/dev/backstage");
             connectionInfoPath.toFile().delete();
         }, true);
-        return new DevServicesResultBuildItem.RunningDevService("backstage", backstageServer.getContainerId(),
-                backstageServer::close, configOverrides).toBuildItem();
+        return DevServicesResultBuildItem.discovered()
+                .name("backstage")
+                .containerId(backstageServer.getContainerId())
+                .config(configOverrides)
+                .build();
     }
 
     void installCatalogInfo(BackstageConfiguration config,
