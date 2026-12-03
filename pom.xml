@@ -33,12 +33,12 @@
 
     <properties>
         <compiler-plugin.version>3.16.0</compiler-plugin.version>
-        <maven.compiler.release>17</maven.compiler.release>
+        <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
         <!-- versions -->
-        <quarkus.version>3.40.1.2</quarkus.version>
+        <quarkus.version>4.0.1</quarkus.version>
         <jandex.version>3.6.1</jandex.version>
         <lombok.version>1.18.48</lombok.version>
         <sundr.version>0.400.1</sundr.version>
@@ -48,8 +48,8 @@
         <!-- quarkiverse -->
         <quarkus-argocd.version>0.5.0</quarkus-argocd.version>
         <quarkus-jgit.version>4.0.0</quarkus-jgit.version>
-        <quarkus-helm.version>1.5.0</quarkus-helm.version>
-        <quarkus-mcp-server.version>2.0.4</quarkus-mcp-server.version>
+        <quarkus-helm.version>2.0.0</quarkus-helm.version>
+        <quarkus-mcp-server.version>3.0.0.Alpha1</quarkus-mcp-server.version>
 
         <surefire-plugin.version>3.6.1</surefire-plugin.version>
     </properties>
