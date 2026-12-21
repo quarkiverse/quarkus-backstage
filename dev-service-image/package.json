@@ -41,7 +41,7 @@
     "node-gyp": "^13.0.0",
     "prettier": "^3.0.0",
     "typescript": "~5.9.0",
-    "webpack": "~5.113.0"
+    "webpack": "~5.114.0"
   },
   "resolutions": {
     "@types/react": "^18",
